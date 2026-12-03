@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Hello Measure</title>
+</head>
+<body>
+<p id="label">Clicked 0 times</p>
+<button id="button">Click</button>
+<script>
+let clicks = 0
+document.getElementById('button').addEventListener('click', () => {
+  document.getElementById('label').textContent = `Clicked ${++clicks} times`
+})
+</script>
+</body>
+</html>
